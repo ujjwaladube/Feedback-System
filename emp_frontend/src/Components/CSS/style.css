@@ -1,0 +1,41 @@
+.container {
+  width: 320px;
+  margin: 60px auto;
+  text-align: center;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.error {
+  color: #dc2626;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.form input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.form input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.form button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 15px;
+  background: #b4bbc9;
+  color: rgb(25, 24, 24);
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+}
